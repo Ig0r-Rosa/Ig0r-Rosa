@@ -11,6 +11,7 @@
 <div align="center">
 
 ![Python](https://img.shields.io/badge/Python-333?style=flat-square&logo=python)
+![Rust](https://img.shields.io/badge/Rust-333?style=flat-square&logo=rust)
 ![PHP](https://img.shields.io/badge/PHP-333?style=flat-square&logo=php)
 ![C%23](https://img.shields.io/badge/C%23-333?style=flat-square&logo=csharp)
 ![JavaScript](https://img.shields.io/badge/JavaScript-333?style=flat-square&logo=javascript)
