@@ -3,7 +3,7 @@
 # 👋 Olá, eu sou o **Igor de Matos da Rosa**
 
 💻 **Desenvolvedor Back-end & Automações com IA**  
-🎓 Engenharia de Computação — **UFSC (Araranguá)**
+🎓 Engenharia de Computação — **UFSC**
 
 </div>
 
